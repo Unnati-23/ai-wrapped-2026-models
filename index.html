@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Wrapped 2026: The Honest AI Model Cheat Sheet | AI with Unnati</title>
+<meta name="description" content="AI Wrapped 2026, Episode 1: every big language and reasoning model of 2026 ranked S to D by Unnati Tripathi. Claude Fable, Opus 5.5, Sonnet 5.5, Haiku 5.5, GPT-6 Luna, Terra, Sol and Astra, Gemini 4 Argon, Carbon, Hydrogen and Neon, and Grok 4.7: what each is best at, what it costs, and which are worth your money.">
+<meta name="theme-color" content="#D02B2F">
+<meta property="og:title" content="AI Wrapped 2026: the honest AI model cheat sheet">
+<meta property="og:description" content="Every big AI model of 2026 ranked S to D: what it's best at, what it costs, and which are worth your money. By @aiwithunnati">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#D02B2F;
+    --red-deep:#B32226;
+    --cream:#FFF8E7;
+    --cream-2:#FAEEDC;
+    --sage-bg:#F3F0DE;
+    --sage:#7F9478;
+    --ink:#1E1E1E;
+    --ink-soft:#4A4644;
+    --line:#E7DDC9;
+    --code:#1A1714;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .display{font-family:"Anton","Impact","Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+  .eyebrow{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--red)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header.site{border-bottom:2px solid var(--line);padding:28px 0 20px;text-align:center}
+  header.site .brand{font-size:clamp(28px,6vw,40px);color:var(--red);text-decoration:none}
+  header.site nav{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 26px;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:0 16px}
+  header.site nav a{text-decoration:none;color:var(--ink-soft)}
+  header.site nav a:hover{color:var(--red)}
+
+  /* Hero */
+  .hero{background:var(--red);color:var(--cream);padding:60px 0 54px}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;font-size:17px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:7px 14px;text-decoration:none;font-family:"Anton","Impact",sans-serif;letter-spacing:.12em;font-size:14px;text-transform:uppercase;color:var(--cream)}
+  .chip:hover{background:rgba(255,255,255,.24)}
+  .chip svg{width:14px;height:14px}
+  .tag{display:inline-block;margin-top:30px;background:var(--cream);color:var(--red);padding:9px 16px 7px;font-size:16px;letter-spacing:.14em}
+  .hero h1{font-size:clamp(46px,11vw,98px);margin:20px 0 24px;max-width:13ch}
+  .hero p.lede{font-size:clamp(19px,2.6vw,23px);max-width:46ch;margin:0;color:#FFF3E6}
+  .hero-cta{margin-top:34px;background:var(--cream);color:var(--ink);padding:24px 24px 22px;border-left:6px solid var(--ink);max-width:660px}
+  .hero-cta .label{font-weight:700;font-size:16px}
+  .hero-cta .label strong{color:var(--red)}
+  .hero-cta p{margin:6px 0 16px;font-size:17px;color:var(--ink-soft)}
+
+  /* Sections */
+  section.block{padding:66px 0 6px}
+  section.block h2{font-size:clamp(36px,7vw,58px);margin:12px 0 16px}
+  .intro{max-width:62ch;color:var(--ink-soft);margin:0 0 28px}
+
+  .why{background:var(--sage-bg);border-left:6px solid var(--sage);padding:24px 26px;margin:0}
+  .why .eyebrow{color:var(--sage)}
+  .why p{margin:8px 0 0}
+  .why a{color:var(--red);font-weight:700}
+
+  /* Feature strip */
+  .flow{display:grid;gap:0;border:2px solid var(--ink);background:#fff}
+  .flow div{padding:18px 20px;border-bottom:2px solid var(--ink)}
+  .flow div:last-child{border-bottom:0}
+  .flow b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:2px}
+
+  /* Buttons */
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .btn{display:inline-block;background:var(--red);color:var(--cream);text-decoration:none;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:16px;padding:14px 20px 12px;border:0;cursor:pointer;transition:background .15s}
+  .btn:hover{background:var(--red-deep)}
+  .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+  /* Topic map */
+  .map{display:grid;gap:16px}
+  .cluster{background:#fff;border:2px solid var(--ink);padding:20px 20px 16px}
+  .cluster h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:21px;margin:0 0 4px}
+  .cluster p{margin:0 0 10px;color:var(--ink-soft);font-size:16px}
+  .cluster ol{list-style:none;padding:0;margin:0}
+  .cluster li{border-top:1.5px solid var(--line)}
+  .cluster li a{display:flex;gap:12px;align-items:baseline;padding:9px 0;text-decoration:none;font-weight:700;font-size:17px}
+  .cluster li a:hover{color:var(--red)}
+  .cluster li span{font-family:"Anton","Impact",sans-serif;color:var(--red);font-size:18px;min-width:26px;font-weight:400}
+
+  /* Topic cards */
+  .proj{background:#fff;border:3px solid var(--ink);padding:26px 20px;margin:0 0 30px;scroll-margin-top:16px}
+  .proj .ptag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .proj .ptag span{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12.5px;padding:4px 9px 3px;background:var(--ink);color:var(--cream)}
+  .proj .ptag span.r{background:var(--red)}
+  .proj .ptag span.s{background:var(--sage)}
+  .proj h3{font-size:clamp(34px,7.5vw,54px);margin:4px 0 10px;line-height:1}
+  .proj .one{font-size:clamp(18px,2.4vw,21px);margin:0 0 16px;font-weight:500}
+  .proj h4{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:20px;margin:24px 0 6px}
+  .proj p{margin:0 0 10px}
+  .proj a{color:var(--red);font-weight:700}
+  .proj .pwhy{background:var(--cream-2);border-left:4px solid var(--red);padding:12px 16px;margin:0}
+  .now{list-style:none;padding:0;margin:6px 0 0;border:2px solid var(--ink)}
+  .now li{padding:12px 14px;border-bottom:1.5px solid var(--line);font-size:16.5px}
+  .now li:last-child{border-bottom:0}
+  .now b{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-right:6px}
+  .learn{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+  .learn li{padding:10px 12px 10px 38px;background:var(--cream);position:relative;font-size:16px}
+  .learn li::before{content:"✓";position:absolute;left:12px;top:9px;color:var(--red);font-weight:700}
+  .warn{background:#fff;border:3px solid var(--red);padding:14px 16px;margin:14px 0 0;font-size:16px}
+  .warn b{color:var(--red)}
+
+  /* Research papers */
+  .papers{display:grid;gap:12px;margin-top:6px}
+  .paper{background:var(--cream);border:2px solid var(--ink);padding:16px 18px;font-size:16px}
+  .paper.main{background:var(--ink);color:var(--cream)}
+  .paper span{display:block}
+  .paper .plabel{display:inline-block;font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:12.5px;padding:3px 8px 2px;background:var(--ink);color:var(--cream);margin-bottom:10px}
+  .paper.main .plabel{background:var(--red)}
+  .proj .paper a.ptitle{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:21px;line-height:1.15;color:var(--ink);text-decoration:none}
+  .proj .paper.main a.ptitle{color:var(--cream)}
+  .proj .paper a.ptitle::after{content:" ↗";color:var(--red)}
+  .proj .paper a.ptitle:hover{color:var(--red)}
+  .paper .pmeta{font-size:14.5px;font-weight:700;margin:6px 0;color:var(--ink-soft)}
+  .paper.main .pmeta{color:#D9CDB8}
+  .paper .pread{margin-top:10px;padding-top:10px;border-top:1.5px solid rgba(255,248,231,.22);font-size:15px}
+  .proj .paper.main .pread a{color:#FF8A7A}
+
+  /* Paper reading list */
+  .plist{list-style:none;padding:0;margin:0;border-top:3px solid var(--ink)}
+  .plist li{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:16px 0;border-bottom:1.5px solid var(--line)}
+  .plist li:last-child{border-bottom:3px solid var(--ink)}
+  .plist .pn{font-family:"Anton","Impact",sans-serif;font-size:34px;line-height:1;color:var(--red)}
+  .plist .ptopic{display:block;font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--ink-soft)}
+  .plist a{display:block;font-weight:700;font-size:18px;line-height:1.35;color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px;margin:2px 0 3px}
+  .plist a:hover{color:var(--red)}
+  .plist em{font-style:normal;font-size:15px;color:var(--ink-soft)}
+  .passes{list-style:none;padding:0;margin:10px 0 0;counter-reset:p}
+  .passes li{counter-increment:p;position:relative;padding:6px 0 6px 34px}
+  .passes li::before{content:counter(p);position:absolute;left:0;top:4px;font-family:"Anton","Impact",sans-serif;font-size:22px;color:var(--sage)}
+
+  /* Resource list */
+  .res{list-style:none;padding:0;margin:8px 0 0;border-top:2px solid var(--ink)}
+  .res li{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:start;padding:11px 0;border-bottom:1.5px solid var(--line);font-size:16px}
+  .res li:last-child{border-bottom:2px solid var(--ink)}
+  .kind{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;padding:4px 0 3px;text-align:center;background:var(--ink);color:var(--cream);margin-top:2px}
+  .kind.watch{background:var(--red)}
+  .kind.try{background:var(--sage)}
+  .res a{color:var(--ink);font-weight:700;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+  .res a:hover{color:var(--red)}
+  .res em{font-style:normal;color:var(--ink-soft)}
+  .track{display:block;margin-top:16px;padding:10px 14px;background:var(--cream-2);border-left:4px solid var(--red);font-size:16px}
+
+  /* Pick your lane */
+  .pick{display:grid;gap:0;border:2px solid var(--ink);background:#fff;margin-bottom:26px}
+  .pick div{padding:18px 18px;border-bottom:2px solid var(--ink)}
+  .pick div:last-child{border-bottom:0}
+  .pick b{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:20px;color:var(--red);margin-bottom:4px}
+  .pick p{margin:0 0 8px;font-size:15.5px;color:var(--ink-soft)}
+  .pick .order{display:flex;flex-wrap:wrap;gap:6px}
+  .pick .order a{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:13px;padding:4px 8px 3px;background:var(--ink);color:var(--cream);text-decoration:none}
+  .pick .order a:hover{background:var(--red)}
+
+  .note{background:#fff;border:2px solid var(--ink);padding:18px 20px;margin:12px 0}
+  .note b{color:var(--red)}
+  .note a{color:var(--red);font-weight:700}
+
+  /* CTA band */
+  .cta-band{background:var(--red);padding:66px 0;margin-top:76px}
+  .cta-card{background:var(--cream);padding:32px 26px 30px}
+  .cta-card h3{font-size:clamp(30px,6vw,46px);margin:10px 0 14px}
+  .cta-card p{margin:0 0 20px;color:var(--ink-soft);max-width:56ch}
+
+  footer.site{padding:52px 0 58px;text-align:center;color:var(--ink-soft);font-size:16px}
+  footer.site .name{font-family:"Anton","Impact",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:26px;color:var(--ink)}
+  footer.site .title{margin:4px 0 12px}
+  footer.site a{color:var(--red);font-weight:700;text-decoration:none}
+  footer.site .fine{margin:22px auto 0;font-size:13px;max-width:60ch}
+  footer.site .copy{margin-top:18px;font-size:15px}
+
+  .totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--cream);font-family:"Anton","Impact",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:10px 12px 8px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--red)}
+
+  @media (min-width:760px){
+    .wrap{padding:0 24px}
+    .flow{grid-template-columns:repeat(5,1fr)}
+    .flow div{border-bottom:0;border-right:2px solid var(--ink)}
+    .flow div:last-child{border-right:0}
+    .map{grid-template-columns:1fr 1fr}
+    .proj{padding:32px 30px}
+    .learn{grid-template-columns:1fr 1fr}
+    .papers{grid-template-columns:3fr 2fr}
+    .papers.one{grid-template-columns:1fr}
+    .pick{grid-template-columns:1fr 1fr}
+    .pick div:nth-child(odd){border-right:2px solid var(--ink)}
+    .pick div:nth-last-child(-n+2){border-bottom:0}
+  }
+  @media (max-width:520px){
+    body{font-size:17px}
+    .res li{grid-template-columns:1fr;gap:4px}
+    .kind{justify-self:start;padding:4px 9px 3px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* Tier list */
+  .tl{display:flex;align-items:center;justify-content:center;font-family:"Anton","Impact",sans-serif;color:#fff;line-height:1}
+  .tl.s,.tb.s{background:var(--red)}
+  .tl.a,.tb.a{background:#DD8A2E}
+  .tl.b,.tb.b{background:var(--sage)}
+  .tl.c,.tb.c{background:var(--ink-soft)}
+  .tl.d,.tb.d{background:#A1988C}
+  .tiers{border:2px solid var(--ink);background:#fff}
+  .tier{display:grid;grid-template-columns:70px 1fr;border-bottom:2px solid var(--ink)}
+  .tier:last-child{border-bottom:0}
+  .tier .tl{font-size:46px}
+  .tier .row{padding:12px 12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+  .tier .cap{flex-basis:100%;margin:0 0 2px;font-size:14.5px;color:var(--ink-soft)}
+  .tier .cap b{color:var(--ink)}
+  .tier .row a{display:inline-block;padding:7px 10px 6px;border:2px solid var(--ink);background:var(--cream);text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.2;color:var(--ink)}
+  .tier .row a small{display:block;font-weight:500;font-size:12.5px;color:var(--ink-soft)}
+  .tier .row a:hover{background:var(--ink);color:var(--cream)}
+  .tier .row a:hover small{color:#D9CDB8}
+
+  /* Cheat sheet table */
+  .sheet-wrap{overflow-x:auto;border:2px solid var(--ink);background:#fff;-webkit-overflow-scrolling:touch}
+  table.sheet{border-collapse:collapse;width:100%;min-width:780px;font-size:15px;line-height:1.4}
+  .sheet th{font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:13px;text-align:left;background:var(--ink);color:var(--cream);padding:10px 12px;white-space:nowrap}
+  .sheet td{padding:10px 12px;border-top:1.5px solid var(--line);vertical-align:top}
+  .sheet tr:nth-child(even) td{background:#FFFCF4}
+  .sheet td.n{font-family:"Anton","Impact",sans-serif;color:var(--red);font-size:17px}
+  .sheet td a{font-weight:700;color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+  .sheet td.p{white-space:nowrap}
+  .tb{display:inline-block;min-width:30px;text-align:center;font-size:17px;padding:4px 6px 3px}
+  .hint{font-size:14px;color:var(--ink-soft);margin:8px 0 0}
+
+  /* Verdict strip on each card */
+  .verdict{display:grid;grid-template-columns:62px 1fr;margin:14px 0 6px;border:2px solid var(--ink)}
+  .verdict .tl{font-size:40px}
+  .verdict p{margin:0;padding:12px 14px;background:var(--cream);font-size:17.5px;font-weight:700;line-height:1.4}
+  .verdict p span{display:block;font-family:"Anton","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;color:var(--ink-soft);margin-bottom:2px}
+
+  /* Episode 2 teaser */
+  .teaser{background:var(--code);color:var(--cream);padding:26px 22px 24px;border-left:6px solid var(--red);margin-top:34px}
+  .teaser .eyebrow{color:#FF8A7A}
+  .teaser h3{font-size:clamp(26px,5vw,38px);margin:8px 0 10px;color:var(--cream)}
+  .teaser p{margin:0 0 16px;color:#F1E6D2}
+
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;background:var(--cream-2);padding:1px 6px;color:var(--ink)}
+  @media (min-width:760px){ .tier{grid-template-columns:86px 1fr} }
+  .pick .order{padding:0;border:0!important}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <a class="brand display" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">AI with Unnati</a>
+  <nav aria-label="Guide sections">
+    <a href="#tiers">Tier list</a>
+    <a href="#sheet">Cheat sheet</a>
+    <a href="#models">All 13</a>
+    <a href="#pick">Pick by job</a>
+    <a href="#money">Worth paying?</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="byline">
+      <span>A free guide by <strong>Unnati Tripathi</strong></span>
+      <a class="chip" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @aiwithunnati
+      </a>
+    </div>
+    <span class="tag display">AI Wrapped 2026 · Episode 1</span>
+    <h1 class="display">The honest AI model cheat sheet.</h1>
+    <p class="lede">Most AI tools launched in 2026 look impressive in demos but do almost nothing for your workflow. So here's my honest ranking of the biggest language and reasoning models of the year, from January to December: 13 verdicts covering 18 models from Anthropic, OpenAI, Google and xAI. For each one: my tier, what it's actually best at, what it costs, the official report, and free videos to learn it.</p>
+    <div class="hero-cta">
+      <div class="label">How to use this: <strong>find your job, then your model</strong></div>
+      <p>Look at the tier list, then jump to <a href="#pick">Pick by job</a> to see which model fits the work you do. Every fact here comes from the official launch posts and was last checked on 20 December 2026.</p>
+      <div class="btn-row">
+        <a class="btn" href="#tiers">See the tier list</a>
+        <a class="btn ghost" href="#sheet">The cheat sheet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section class="block" id="tiers">
+  <div class="wrap">
+    <span class="eyebrow">Part 01 · The tier list</span>
+    <h2 class="display">2026's models, S to D</h2>
+    <p class="intro">This is my ranking from the video. Tap any model to see why it got its tier.</p>
+    <div class="tiers">
+      <div class="tier"><span class="tl s">S</span><div class="row"><p class="cap"><b>Worth your money.</b> The best at what they do.</p><a href="#m2">Claude Fable 5 series<small>Anthropic · Jun – Nov 2026</small></a><a href="#m5">Claude Opus 5.5<small>Anthropic · Sep 2026</small></a><a href="#m6">Claude Sonnet 5.5<small>Anthropic · Sep 2026</small></a><a href="#m10">Gemini 4 Neon<small>Google · Nov 2026</small></a><a href="#m12">GPT-6.2 Sol<small>OpenAI · Nov 2026</small></a><a href="#m13">GPT-6.3 Astra<small>OpenAI · Dec 2026</small></a></div></div>
+      <div class="tier"><span class="tl a">A</span><div class="row"><p class="cap"><b>Great value.</b> Fast, cheap or free, and good enough for most jobs.</p><a href="#m3">GPT-6 Luna &amp; Claude Haiku 5.5<small>OpenAI + Anthropic · Sep – Oct 2026</small></a><a href="#m9">Gemini 4 Hydrogen<small>Google · Nov 2026</small></a><a href="#m11">GPT-6.1 Terra<small>OpenAI · Oct 2026</small></a></div></div>
+      <div class="tier"><span class="tl b">B</span><div class="row"><p class="cap"><b>Powerful, but overkill</b> for everyday work.</p><a href="#m8">Gemini 4 Carbon<small>Google · Nov 2026</small></a></div></div>
+      <div class="tier"><span class="tl c">C</span><div class="row"><p class="cap"><b>Fine, but better alternatives exist,</b> or not worth an extra subscription.</p><a href="#m4">Grok 4.7<small>xAI · Sep 2026</small></a><a href="#m7">Gemini 4 Argon<small>Google · Oct 2026</small></a></div></div>
+      <div class="tier"><span class="tl d">D</span><div class="row"><p class="cap"><b>Skip.</b> Replaced by something better and cheaper.</p><a href="#m1">Claude Opus 4.6, 4.7 &amp; 4.8<small>Anthropic · Feb – May 2026</small></a></div></div>
+    </div>
+    <p class="note"><b>How I ranked them:</b> not on benchmark scores alone. A model earns S if it's the best at a real job <em>and</em> worth what it costs. That's why a cheap model can beat a more powerful one, and why Google's strongest model, Carbon, lands in B.</p>
+  </div>
+</section>
+
+<!-- CHEAT SHEET -->
+<section class="block" id="sheet">
+  <div class="wrap">
+    <span class="eyebrow">Part 02 · The cheat sheet</span>
+    <h2 class="display">Everything on one page</h2>
+    <p class="intro">Screenshot this. The numbers follow the order in my video.</p>
+    <div class="sheet-wrap">
+      <table class="sheet">
+        <thead><tr><th>#</th><th>Model</th><th>Maker</th><th>Out</th><th>Tier</th><th>Use it for</th><th>API price</th><th>Where to get it</th></tr></thead>
+        <tbody>
+          <tr><td class="n">01</td><td><a href="#m1">Claude Opus 4.6 / 4.7 / 4.8</a></td><td>Anthropic</td><td>Feb–May</td><td><span class="tl tb d">D</span></td><td>Nothing new. Switch to Opus 5.5</td><td class="p">$5 / $25</td><td>Claude plans, API</td></tr>
+          <tr><td class="n">02</td><td><a href="#m2">Claude Fable 5.2 (5 series)</a></td><td>Anthropic</td><td>Jun–Nov</td><td><span class="tl tb s">S</span></td><td>Hardest coding, science research</td><td class="p">$8 / $40</td><td>Pro, Max, Ultra, Team, Enterprise</td></tr>
+          <tr><td class="n">03</td><td><a href="#m3">GPT-6 Luna</a></td><td>OpenAI</td><td>Sep</td><td><span class="tl tb a">A</span></td><td>Fast, cheap, repetitive tasks</td><td class="p">$0.10 / $0.50</td><td><b>Free</b> in ChatGPT desktop app</td></tr>
+          <tr><td class="n">03</td><td><a href="#m3">Claude Haiku 5.5</a></td><td>Anthropic</td><td>Oct</td><td><span class="tl tb a">A</span></td><td>Repetitive tasks, sub-agents, browser use</td><td class="p">$0.10 / $0.50</td><td>Claude API, cloud platforms</td></tr>
+          <tr><td class="n">04</td><td><a href="#m4">Grok 4.7</a></td><td>xAI</td><td>Sep</td><td><span class="tl tb c">C</span></td><td>Real-time news and X</td><td class="p">$2 / $6</td><td><b>Free</b> to try in Grok app</td></tr>
+          <tr><td class="n">05</td><td><a href="#m5">Claude Opus 5.5</a></td><td>Anthropic</td><td>Sep</td><td><span class="tl tb s">S</span></td><td>Building complex apps</td><td class="p">$4 / $20</td><td>Claude plans, Claude Code, API</td></tr>
+          <tr><td class="n">06</td><td><a href="#m6">Claude Sonnet 5.5</a></td><td>Anthropic</td><td>Sep</td><td><span class="tl tb s">S</span></td><td>Powerful coding at lower cost</td><td class="p">$2 / $10</td><td>Claude plans, Claude Code, API</td></tr>
+          <tr><td class="n">07</td><td><a href="#m7">Gemini 4 Argon</a></td><td>Google</td><td>Oct</td><td><span class="tl tb c">C</span></td><td>Only if you already use it</td><td class="p">$2 / $10*</td><td>Google AI Pro, Ultra, API</td></tr>
+          <tr><td class="n">08</td><td><a href="#m8">Gemini 4 Carbon</a></td><td>Google</td><td>Nov</td><td><span class="tl tb b">B</span></td><td>Hardest research and coding</td><td class="p">$2 / $10*</td><td>Google AI Ultra, API</td></tr>
+          <tr><td class="n">09</td><td><a href="#m9">Gemini 4 Hydrogen</a></td><td>Google</td><td>Nov</td><td><span class="tl tb a">A</span></td><td>Everyday work, for free</td><td class="p">$1.50 / $7.50</td><td><b>Free</b> in Gemini app and Search</td></tr>
+          <tr><td class="n">10</td><td><a href="#m10">Gemini 4 Neon</a></td><td>Google</td><td>Nov</td><td><span class="tl tb s">S</span></td><td>Research and coding</td><td class="p">$3 / $15</td><td>Google AI Pro, Ultra, API</td></tr>
+          <tr><td class="n">11</td><td><a href="#m11">GPT-6.1 Terra</a></td><td>OpenAI</td><td>Oct</td><td><span class="tl tb a">A</span></td><td>Computer automation</td><td class="p">$1 / $5</td><td>Paid ChatGPT plans, API</td></tr>
+          <tr><td class="n">12</td><td><a href="#m12">GPT-6.2 Sol</a></td><td>OpenAI</td><td>Nov</td><td><span class="tl tb s">S</span></td><td>Everyday work, best value</td><td class="p">$2 / $10</td><td>Paid ChatGPT plans, API</td></tr>
+          <tr><td class="n">13</td><td><a href="#m13">GPT-6.3 Astra</a></td><td>OpenAI</td><td>Dec</td><td><span class="tl tb s">S</span></td><td>Complex, long-running projects</td><td class="p">$8 / $40</td><td>Plus and above, API</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">On a phone, swipe the table sideways to see every column.</p>
+    <div class="note">
+      <p style="margin:0 0 8px"><b>Reading the prices:</b> API prices are in US dollars per million tokens, input / output. A million tokens is roughly 750,000 words. If you only use the chat apps, what you pay is your plan, not these numbers. Still, the API price is a good guide to how "heavy" a model is.</p>
+      <p style="margin:0">* Argon and Carbon launched at an introductory price. Check <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Google's pricing page</a> for today's rate. Official pricing pages: <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude</a>, <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">OpenAI</a>, <a href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">xAI</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THE 13 -->
+<section class="block" id="models">
+  <div class="wrap">
+    <span class="eyebrow">Part 03 · The 13 verdicts</span>
+    <h2 class="display">January to December</h2>
+    <p class="intro">Each model, in the order of my video: my verdict, the facts, why it got its tier, what to use it for, and where to learn more.</p>
+
+    <article class="proj" id="m1">
+      <div class="ptag"><span class="r">No. 01</span><span>Anthropic · Feb – May 2026</span></div>
+      <h3 class="display">Claude Opus 4.6, 4.7 &amp; 4.8</h3>
+      <div class="verdict"><span class="tl d">D</span><p><span>My verdict · D tier</span>You can skip these for Opus 5.5.</p></div>
+      <p class="one">Anthropic's top models from the first half of 2026. Strong in their day, now replaced by something better and cheaper.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Opus 4.6 on 5 Feb, Opus 4.7 on 16 Apr, Opus 4.8 on 28 May 2026.</li>
+        <li><b>Price</b>$5 in / $25 out per million tokens on the API.</li>
+        <li><b>Known for</b>4.6 brought a 1M-token memory (context window) to Opus for the first time, in beta. 4.7 got better at hard coding and could see images in more detail. 4.8 added the effort control in claude.ai and a much cheaper fast mode.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Opus 5.5 came out in September. Anthropic says it performs at the level of Fable 5.1 on most work, and it costs less: $4 / $20 instead of $5 / $25. Better and cheaper means there is no reason to pick a 4.x model for new work.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>If a tool or app still has you on Opus 4.x, switch the model to Opus 5.5.</li>
+        <li>On the API, change the model name to <code>claude-opus-5-5</code>.</li>
+        <li>Only stay on 4.x for a workflow you have tested and can't re-test yet.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> D doesn't mean bad. Opus 4.6 had the top score on Terminal-Bench 2.0 when it launched. These models are D only because a better, cheaper option now exists.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://www.anthropic.com/claude-opus-4-8-system-card" target="_blank" rel="noopener">Claude Opus 4.8 System Card</a>
+          <span class="pmeta">Anthropic · May 2026</span>
+          <span class="pdesc">The last and best of the 4.x models. Read the capability tables to see what Opus 5.5 is being compared against.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.anthropic.com/news/claude-opus-4-6" target="_blank" rel="noopener">Introducing Claude Opus 4.6</a>
+          <span class="pmeta">Anthropic · Feb 2026</span>
+          <span class="pdesc">The launch post. The <a href="https://www.anthropic.com/claude-opus-4-6-system-card" target="_blank" rel="noopener">4.6</a> and <a href="https://anthropic.com/claude-opus-4-7-system-card" target="_blank" rel="noopener">4.7</a> system cards are here too.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=4gzi8fME3Po" target="_blank" rel="noopener">Claude Opus 4.8 Full Breakdown &amp; Testing</a> <em>· The AI Advantage, 11 min. What 4.8 changed, so you know what you're upgrading from.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.anthropic.com/news/claude-opus-5-5" target="_blank" rel="noopener">Read what Opus 5.5 replaced them with</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m2">
+      <div class="ptag"><span class="r">No. 02</span><span>Anthropic · Jun – Nov 2026</span></div>
+      <h3 class="display">Claude Fable 5 series</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Exceptional for complex coding and scientific research.</p></div>
+      <p class="one">Fable 5, 5.1 and 5.2 are Anthropic's most capable models that anyone can use. Anthropic calls Fable a "Mythos-class" model made safe for general use.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>Fable 5 on 9 Jun 2026 (paused on 12 Jun, back on 1 Jul). Fable 5.1 in September. Fable 5.2 on 9 Nov.</li>
+        <li><b>Price</b>Fable 5.2 is $8 in / $40 out per million tokens, down from $10 / $50 for 5.1.</li>
+        <li><b>Where</b>Claude Pro, Max, Ultra, Team and Enterprise plans. On the API it's <code>claude-fable-5-2</code>.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Anthropic says the longer and harder the task, the bigger Fable's lead over its other models. In testing before launch, Fable 5.2 helped design three working electronic devices from scratch, solved two open problems in the physics of black holes, and formalised the proof of Fermat's Last Theorem in 30 hours.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Your hardest coding: giant migrations, bugs nobody can find.</li>
+        <li>Scientific research, maths, finance and technical analysis.</li>
+        <li>Tasks that run for hours or days without you watching.</li>
+        <li>Skip it for simple chat. It costs twice as much as Opus 5.5.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Fable has strong safety filters. Some cybersecurity and biology questions get answered by a less capable fallback model instead, and the filters sometimes catch harmless requests. If you do security or biology research, Anthropic has verification programs for that.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card" target="_blank" rel="noopener">Claude Fable 5.2 &amp; Mythos 5.2 System Card</a>
+          <span class="pmeta">Anthropic · Nov 2026</span>
+          <span class="pdesc">The full report on what the model can do and how it was safety-tested. Start with the capability tables.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Introducing Claude Fable 5.2 and Mythos 5.2</a>
+          <span class="pmeta">Anthropic · Nov 2026</span>
+          <span class="pdesc">The launch post, with the black-hole and Fermat examples.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=9yklODX-zY4" target="_blank" rel="noopener">Claude Fable 5.2 Is Better Than We Think</a> <em>· BetterWay, 9 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=QCSavlDtZOE" target="_blank" rel="noopener">The NEW Claude Fable 5.2: No Hype Tests and 7 Great Use Cases</a> <em>· RoboNuggets, 17 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.anthropic.com/claude/fable" target="_blank" rel="noopener">Claude Fable page: plans and pricing</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m3">
+      <div class="ptag"><span class="r">No. 03</span><span>OpenAI + Anthropic · Sep – Oct 2026</span></div>
+      <h3 class="display">GPT-6 Luna &amp; Claude Haiku 5.5</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Fast and affordable for repetitive tasks.</p></div>
+      <p class="one">The small, fast, cheap models from OpenAI and Anthropic. Built for doing the same kind of job thousands of times.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Luna</b>OpenAI, launched 22 Sep 2026. $0.10 in / $0.50 out per million tokens. Free and Go users can use it in the ChatGPT desktop app.</li>
+        <li><b>Haiku 5.5</b>Anthropic, launched 7 Oct 2026. $0.10 in / $0.50 out for prompts up to 100k tokens. Anthropic's fastest model, and about 75% cheaper to run than Haiku 4.5.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>They cost almost nothing and are still good. OpenAI says Luna at max effort is comparable to Claude Opus 5 at medium effort on one coding test, at 93% lower cost per task. Anthropic says Haiku 5.5 handles summaries, compaction, database queries and classification reliably. They're A, not S, because they aren't built for your hardest thinking.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Summarising, sorting and tagging large piles of text.</li>
+        <li>Pulling data out of emails, invoices and forms.</li>
+        <li>Customer support replies and simple chatbots.</li>
+        <li>Sub-agents inside coding tools, and browser use (Haiku).</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Both companies publish their own benchmarks. Anthropic's table has Haiku 5.5 ahead of Luna on most tests, and OpenAI's numbers favour Luna. Try both on your own task before you pick.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://www.anthropic.com/claude-haiku-5-5-system-card" target="_blank" rel="noopener">Claude Haiku 5.5 System Card</a>
+          <span class="pmeta">Anthropic · Oct 2026</span>
+          <span class="pdesc">Has the side-by-side table with GPT-6 Luna.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum" target="_blank" rel="noopener">GPT-6 Luna System Card: October update</a>
+          <span class="pmeta">OpenAI · Oct 2026</span>
+          <span class="pdesc">OpenAI's report on the updated Luna in ChatGPT.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=4vANw-9XMiw" target="_blank" rel="noopener">GPT-6 Sol And Luna Are Here: This Price Feels Illegal</a> <em>· Vaibhav Sisinty, 23 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=rGUzoHunuV8" target="_blank" rel="noopener">Claude Haiku 5.5 Is INSANE: The BEST Cheap Model Yet</a> <em>· Bijan Bowen, 31 min. Long, hands-on tests.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/download/" target="_blank" rel="noopener">Get the ChatGPT desktop app (Luna is free there)</a></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://www.anthropic.com/news/claude-haiku-5-5" target="_blank" rel="noopener">Haiku 5.5 launch post</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m4">
+      <div class="ptag"><span class="r">No. 04</span><span>xAI · Sep 2026</span></div>
+      <h3 class="display">Grok 4.7</h3>
+      <div class="verdict"><span class="tl c">C</span><p><span>My verdict · C tier</span>Great for real-time information, but not worth another subscription.</p></div>
+      <p class="one">xAI's best model. Its real strength is Grok's live connection to what's happening on X and the web right now.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>21 Sep 2026, after at least five delays.</li>
+        <li><b>Price</b>$2 in / $6 out per million tokens on the API, the same as Grok 4.6.</li>
+        <li><b>Where</b>Grok app (free to try), Cursor, Grok Build and the xAI API.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Grok is the quickest way to find out what people are saying right now. But Decrypt's review found it in second place behind Claude Fable 5.1 on the GDPval and AA-Briefcase work tests. If you already pay for Claude, ChatGPT or Gemini, a Grok subscription on top adds little.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Breaking news, trends and what people on X are saying right now.</li>
+        <li>Use the free version for this. Don't stack another paid plan.</li>
+        <li>Developers: the API price is low for what you get.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> The C is about the subscription, not the tech. On xAI's own chart Grok 4.7 has good price-performance on long coding tasks (CursorBench 4.0), so for API users it can be a sensible budget pick.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://x.ai/news/grok-4-7" target="_blank" rel="noopener">Introducing Grok 4.7</a>
+          <span class="pmeta">xAI · Sep 2026</span>
+          <span class="pdesc">The official launch post, with benchmarks and pricing.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://decrypt.co/378824/xai-launches-grok-4-7" target="_blank" rel="noopener">xAI Launches Grok 4.7. It's Bigger, But Late to the AI Frontier Party</a>
+          <span class="pmeta">Decrypt · Sep 2026</span>
+          <span class="pdesc">An independent review: 2.1 trillion parameters, the delays, and where it ranks.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=wB5eMyhFfRQ" target="_blank" rel="noopener">Elon Musk Just Released Grok 4.7, And It's NOT What We Expected</a> <em>· TheAIGRID, 10 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://grok.com/" target="_blank" rel="noopener">Try Grok free</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m5">
+      <div class="ptag"><span class="r">No. 05</span><span>Anthropic · Sep 2026</span></div>
+      <h3 class="display">Claude Opus 5.5</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Excellent for building complex applications.</p></div>
+      <p class="one">The first model in Anthropic's Claude 5.5 family, and the one Anthropic positions as its leading model for serious work.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>22 Sep 2026.</li>
+        <li><b>Price</b>$4 in / $20 out per million tokens. Anthropic says it costs 40% less to run than Opus 5.</li>
+        <li><b>Where</b>All Claude plans that include Opus, Claude Code, and the API as <code>claude-opus-5-5</code>.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Anthropic says Opus 5.5 performs at the level of Fable 5.1 on most work for much less money. One early tester finished a 680,000-line code migration in less than a day. Asked to speed up every page of a web app, it succeeded 39 times out of 40. It also had the best score of any model yet on Anthropic's safety and behaviour tests.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Building full apps from scratch.</li>
+        <li>Big refactors, migrations and code audits.</li>
+        <li>Long agent jobs in Claude Code.</li>
+        <li>Work where judgment matters more than speed.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Thinking mode can no longer be switched off on Opus 5.5. It also has the same biology and cybersecurity safety filters as Fable 5.1.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://anthropic.com/claude-opus-5-5-system-card" target="_blank" rel="noopener">Claude Opus 5.5 System Card</a>
+          <span class="pmeta">Anthropic · Sep 2026</span>
+          <span class="pdesc">The full capability and safety report.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.anthropic.com/news/claude-opus-5-5" target="_blank" rel="noopener">Introducing Claude Opus 5.5</a>
+          <span class="pmeta">Anthropic · Sep 2026</span>
+          <span class="pdesc">The launch post, with the 680,000-line migration story.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=dP-0nt4U2QE" target="_blank" rel="noopener">Claude Opus 5.5 Is Here and It's INCREDIBLE</a> <em>· Parker Prompts, 11 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude plans and pricing</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m6">
+      <div class="ptag"><span class="r">No. 06</span><span>Anthropic · Sep 2026</span></div>
+      <h3 class="display">Claude Sonnet 5.5</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Powerful coding at lower costs.</p></div>
+      <p class="one">The middle model in the Claude 5.5 family: half the price of Opus 5.5, and faster.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>28 Sep 2026.</li>
+        <li><b>Price</b>$2 in / $10 out per million tokens. Cache reads were halved to $0.10 on 7 Oct, which makes most agent work about 20% cheaper.</li>
+        <li><b>Speed</b>More than 30% faster than Sonnet 5. Anthropic's fastest Sonnet yet.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, a test of coding agents, and lands two points below Opus 5.5 on GDPval-AA, a test of real-world work. Anthropic says it's strongest at well-scoped everyday tasks, fixing bugs, and making polished documents, slides and spreadsheets. It also has a sharp eye for design.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Everyday coding and bug fixes.</li>
+        <li>Documents, slides and spreadsheets.</li>
+        <li>Fast back-and-forth when you're iterating.</li>
+        <li>Switch to Opus 5.5 for messy, high-stakes architecture work.</li>
+      </ul>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://www.anthropic.com/claude-sonnet-5-5-system-card" target="_blank" rel="noopener">Claude Sonnet 5.5 System Card</a>
+          <span class="pmeta">Anthropic · Sep 2026</span>
+          <span class="pdesc">The full capability and safety report.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://www.anthropic.com/news/claude-sonnet-5-5" target="_blank" rel="noopener">Introducing Claude Sonnet 5.5</a>
+          <span class="pmeta">Anthropic · Sep 2026</span>
+          <span class="pdesc">The launch post. Fun fact: it's the first Sonnet to beat Pokémon Red from screenshots alone.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=55QMMgRo1c0" target="_blank" rel="noopener">Claude Sonnet 5.5 vs Opus 5.5 in Hindi: Who Builds a Better 3D Game?</a> <em>· AI Learners India, 7 min. In Hindi.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=s5nkj-L2vAw" target="_blank" rel="noopener">Introducing Claude Sonnet 5.5</a> <em>· Claude, 14 seconds. The official teaser.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude plans and pricing</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m7">
+      <div class="ptag"><span class="r">No. 07</span><span>Google · Oct 2026</span></div>
+      <h3 class="display">Gemini 4 Argon</h3>
+      <div class="verdict"><span class="tl c">C</span><p><span>My verdict · C tier</span>Better alternatives exist.</p></div>
+      <p class="one">The first Gemini 4 model. Built for deep work in coding, finance, legal, cybersecurity and science.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>13 Oct 2026.</li>
+        <li><b>Price</b>Launched at an introductory $2 in / $10 out per million tokens.</li>
+        <li><b>Where</b>Gemini API, Antigravity (Ultra), and the Gemini app and AI Mode for Pro and Ultra subscribers.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Within five weeks Google released three more Gemini 4 models, and they beat Argon. Carbon goes further on the hardest tasks. Google says Hydrogen scores higher than Argon on the Artificial Analysis Intelligence Index (51 vs 50) while costing less and being free to everyone. Neon ranks higher still.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Keep it only if your team already built on it and it works.</li>
+        <li>For anything new, pick Neon (best all-rounder) or Hydrogen (free).</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> Argon isn't weak. It was #1 on the Vals Index at launch, and it helped Google's Chrome team finish months of refactoring in weeks. It's C because Google's newer models do the same job better.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Argon Model Card</a>
+          <span class="pmeta">Google DeepMind · Oct 2026</span>
+          <span class="pdesc">Google's official model card (PDF).</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener">Gemini 4 Argon: Built to solve your hardest problems</a>
+          <span class="pmeta">Google · Oct 2026</span>
+          <span class="pdesc">The launch post, with the Chrome refactor story.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=vsAAgH_nYzM" target="_blank" rel="noopener">Is this the Start of AGI? Gemini 4 Argon review!</a> <em>· CodeWithHarry, 20 min. In Hindi.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Jh6mgf9M06M" target="_blank" rel="noopener">Gemini 4 Argon: What's new and what's next</a> <em>· Google for Developers, 30 min.</em></span></li>
+
+      </ul>
+    </article>
+
+    <article class="proj" id="m8">
+      <div class="ptag"><span class="r">No. 08</span><span>Google · Nov 2026</span></div>
+      <h3 class="display">Gemini 4 Carbon</h3>
+      <div class="verdict"><span class="tl b">B</span><p><span>My verdict · B tier</span>Powerful, but overkill for everyday tasks.</p></div>
+      <p class="one">Google's strongest model. Built for the problems that push a model to its limits.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>10 Nov 2026 for everyone. Cybersecurity defenders got it two weeks earlier.</li>
+        <li><b>Price</b>Introductory $2 in / $10 out per million tokens, the same as Argon.</li>
+        <li><b>Where</b>Gemini API for paying developers. In the Gemini app, Antigravity and AI Mode it needs Google AI Ultra, Google's top plan.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Google says Carbon ranks #1 on CursorBench 4.0, Perplexity's WANDR and Zapier's AutomationBench. But it's designed to use more tokens than Argon: it explores more, thinks longer and checks its work for longer. That's great for a hard research problem. For emails, summaries and everyday documents it's slower and costs more than you need, and you need Ultra to use it in the app.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Hard multi-step coding and debugging.</li>
+        <li>Open-ended scientific research.</li>
+        <li>Leading a team of agents with /swarm in Google Antigravity (preview).</li>
+        <li>Not for everyday chat. Use Neon or Hydrogen for that.</li>
+      </ul>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Carbon Model Card</a>
+          <span class="pmeta">Google DeepMind · Nov 2026</span>
+          <span class="pdesc">Google's official model card (PDF).</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener">Gemini 4 Carbon is now available</a>
+          <span class="pmeta">Google · Nov 2026</span>
+          <span class="pdesc">The launch post, including /swarm.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=QnP4YeBib70" target="_blank" rel="noopener">NEW Gemini 4 Carbon: Opus 5.5 Killer?</a> <em>· Mehul Mohan, 13 min.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=0GSvcg9wncc" target="_blank" rel="noopener">Gemini 4 Carbon Is INSANE</a> <em>· Bijan Bowen, 39 min. Long, hands-on tests.</em></span></li>
+
+      </ul>
+    </article>
+
+    <article class="proj" id="m9">
+      <div class="ptag"><span class="r">No. 09</span><span>Google · Nov 2026</span></div>
+      <h3 class="display">Gemini 4 Hydrogen</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Fast, capable and free.</p></div>
+      <p class="one">Google's fast everyday model, and the one that brings Gemini 4 to everyone for free.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>12 Nov 2026.</li>
+        <li><b>Free</b>Available on every tier of the Gemini app, Google Search, Google AI Studio and the Gemini API.</li>
+        <li><b>Price</b>$1.50 in / $7.50 out per million tokens, the same across its whole 1M-token context.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Compared with Gemini 3.8 Flash, Google says Hydrogen finishes tasks 2.5× faster, more than triples its Terminal-Bench 4.1 score (57% vs 18.2%), and makes up facts more than five times less often. It even edges out Argon on the Artificial Analysis Intelligence Index. It's A, not S, because the hardest reasoning still belongs to Neon and Carbon.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Everyday questions, writing and quick research.</li>
+        <li>Quick coding and automations.</li>
+        <li>The "worker" model under a bigger model in multi-agent setups.</li>
+        <li>Anyone who wants a strong model without paying.</li>
+      </ul>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Hydrogen Model Card</a>
+          <span class="pmeta">Google DeepMind · Nov 2026</span>
+          <span class="pdesc">Google's official model card (PDF).</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener">Introducing Gemini 4 Hydrogen</a>
+          <span class="pmeta">Google · Nov 2026</span>
+          <span class="pdesc">The launch post, including the Orchestrator in Antigravity.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=bm8x0hopWTU" target="_blank" rel="noopener">Gemini 4 Hydrogen Just Dropped (Personally Tested)</a> <em>· Paul J Lipsky, 9 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Jp4toiNwEWg" target="_blank" rel="noopener">Gemini 4 Hydrogen is FREE: How to Automate Your Daily Tasks</a> <em>· The Tech Girl, 8 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://gemini.google.com/" target="_blank" rel="noopener">Try it free in the Gemini app</a></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m10">
+      <div class="ptag"><span class="r">No. 10</span><span>Google · Nov 2026</span></div>
+      <h3 class="display">Gemini 4 Neon</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Excellent for research and coding.</p></div>
+      <p class="one">The middle Gemini 4 model. Near-frontier intelligence that finishes tasks fast, at a mid-range price.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>18 Nov 2026.</li>
+        <li><b>Price</b>$3 in / $15 out per million tokens (cached input is 95% off). 1M-token context.</li>
+        <li><b>Where</b>Gemini API and AI Studio, plus the Gemini app and Antigravity for Google AI Pro and Ultra subscribers.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>Google says Neon ranks #1 on the Artificial Analysis Coding Agent Index, #3 overall on the Artificial Analysis Intelligence Index, and #2 on the Vals Index. It's best in class on Terminal-Bench Science (70.5%) and had Google's lowest rate of made-up facts yet. It can also direct a team of Hydrogen sub-agents working in parallel.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Research reports from PDFs, spreadsheets, charts, audio and video.</li>
+        <li>Coding and long agent workflows.</li>
+        <li>Science, maths and technical analysis.</li>
+        <li>The best price-to-power pick in the Gemini family.</li>
+      </ul>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Neon Model Card</a>
+          <span class="pmeta">Google DeepMind · Nov 2026</span>
+          <span class="pdesc">Google's official model card (PDF).</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Introducing Gemini 4 Neon</a>
+          <span class="pmeta">Google · Nov 2026</span>
+          <span class="pdesc">The launch post, with every benchmark rank.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=Ov1u-C2TuF4" target="_blank" rel="noopener">How to Use Gemini 4 Neon: Full Tutorial</a> <em>· Skill Leap AI, 14 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=wr_RP850CIY" target="_blank" rel="noopener">What Googlers built with Gemini 4 Neon</a> <em>· Google for Developers, 7 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini app</a></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://antigravity.google/" target="_blank" rel="noopener">Google Antigravity</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m11">
+      <div class="ptag"><span class="r">No. 11</span><span>OpenAI · Oct 2026</span></div>
+      <h3 class="display">GPT-6.1 Terra</h3>
+      <div class="verdict"><span class="tl a">A</span><p><span>My verdict · A tier</span>Great for computer automation.</p></div>
+      <p class="one">OpenAI's fast, efficient model for using a computer like a person does: clicking, typing, filling forms, editing videos.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>26 Oct 2026.</li>
+        <li><b>Price</b>$1 in / $5 out per million tokens, half the price of GPT-6.1 Sol.</li>
+        <li><b>Where</b>ChatGPT Work and Codex on paid plans, and the API as <code>gpt-6.1-terra</code>. It also powers <a href="https://unnati-23.github.io/ai-agent-words-guide/#t9" target="_blank" rel="noopener">Skydive</a>, ChatGPT's new live computer-use mode.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>OpenAI says Terra finishes computer tasks more than three times faster than GPT-6 Astra and GPT-6.1 Sol. At max effort it costs about 9× less per task than Claude Opus 5.5. It's A, not S, because it's a mid-tier model: your hardest reasoning and coding still belongs to Sol or Astra.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Copying invoice details into accounting software.</li>
+        <li>Filling out forms and repetitive desktop tasks.</li>
+        <li>Reading technical drawings, charts and screenshots.</li>
+        <li>Clear, natural writing at a low price.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> AI that controls your computer can click the wrong thing. Give it limited accounts and tools, and check the result in the app yourself. Matt Maher's review below shows where it shines and where it fails.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://deploymentsafety.openai.com/gpt-6-1-terra" target="_blank" rel="noopener">GPT-6.1 Terra System Card (addendum)</a>
+          <span class="pmeta">OpenAI · Oct 2026, updated Dec 2026</span>
+          <span class="pdesc">Since 14 Dec it also has an appendix on Skydive.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://openai.com/index/introducing-gpt-6-1-terra/" target="_blank" rel="noopener">Introducing GPT-6.1 Terra</a>
+          <span class="pmeta">OpenAI · Oct 2026</span>
+          <span class="pdesc">The launch post, with the speed and cost comparisons.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=KwHKVA9fjd4" target="_blank" rel="noopener">GPT-6.1 Terra Is Fantastic at Some Work and Terrible at Others</a> <em>· Matt Maher, 22 min. The honest review.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=tTuk4pGnT0A" target="_blank" rel="noopener">GPT-6.1 Terra is now in orbit</a> <em>· OpenAI, 32 seconds. The official teaser.</em></span></li>
+
+      </ul>
+    </article>
+
+    <article class="proj" id="m12">
+      <div class="ptag"><span class="r">No. 12</span><span>OpenAI · Nov 2026</span></div>
+      <h3 class="display">GPT-6.2 Sol</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Excellent value for everyday work.</p></div>
+      <p class="one">OpenAI's efficient, versatile model for everyday work. OpenAI calls it its "go-to model".</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>17 Nov 2026.</li>
+        <li><b>Price</b>$2 in / $10 out per million tokens, unchanged from GPT-6.1 Sol.</li>
+        <li><b>Where</b>ChatGPT Work, Codex, and the API as <code>gpt-6.2-sol</code>.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>OpenAI says Sol comes within 0.5 points of its flagship GPT-6.2 Astra on FrontierCode 2.0, a coding test, at about one-fifth of the cost. It finishes more tasks on the same paid plan, and many OpenAI employees use it as their default for both technical and non-technical work.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Daily writing, analysis and research.</li>
+        <li>Coding and multi-step agent work.</li>
+        <li>Getting the most out of your ChatGPT usage limits.</li>
+        <li>Move up to GPT-6.3 Astra only for the hardest, longest jobs.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> GPT-6.2 drew mixed reviews, mainly for Astra. OpenAI replaced Astra with 6.3 within a month, but Sol is still its pick for everyday work.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" target="_blank" rel="noopener">GPT-6.2 System Card</a>
+          <span class="pmeta">OpenAI · Nov 2026</span>
+          <span class="pdesc">Covers both GPT-6.2 Astra and Sol.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">Introducing GPT-6.2 Astra and Sol</a>
+          <span class="pmeta">OpenAI · Nov 2026</span>
+          <span class="pdesc">The launch post.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=pSGKvqaJQcw" target="_blank" rel="noopener">GPT-6.2 Sol vs GPT-6.2 Astra: STOP Wasting Your Usage Limit</a> <em>· ByteGrad, 21 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=C1zYX5jwqq4" target="_blank" rel="noopener">GPT-6.2 Astra and GPT-6.2 Sol: Models built for the real world</a> <em>· OpenAI, 2 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a></span></li>
+      </ul>
+    </article>
+
+    <article class="proj" id="m13">
+      <div class="ptag"><span class="r">No. 13</span><span>OpenAI · Dec 2026</span></div>
+      <h3 class="display">GPT-6.3 Astra</h3>
+      <div class="verdict"><span class="tl s">S</span><p><span>My verdict · S tier</span>Ideal for complex, long-running projects.</p></div>
+      <p class="one">OpenAI's new flagship model for your hardest work. It came out on 11 December, nine days ago.</p>
+
+      <h4>The facts</h4>
+      <ul class="now">
+        <li><b>Out</b>11 Dec 2026.</li>
+        <li><b>Price</b>$8 in / $40 out per million tokens. Plus, Pro and Business users get 3× more usage than they had with GPT-6.2 Astra.</li>
+        <li><b>Where</b>ChatGPT Work and Codex for Plus, Pro, Business, Enterprise and Edu users, and the API as <code>gpt-6.3-astra</code>.</li>
+      </ul>
+
+      <h4>Why this tier</h4>
+      <p>The big new feature is persistent mode, in Codex and the API. Astra can work on one request on its own for hours, sometimes for more than a day, learning from each attempt. Given up to 24 hours, it solved 78.5% of a set of hard maths research problems, up from 67.3% at max effort. It's also the first Astra that understands audio and video directly. In 855 website tests, reviewers preferred its sites over GPT-6.2 Astra's nearly 4 times out of 5.</p>
+
+      <h4>Use it for</h4>
+      <ul class="learn">
+        <li>Building whole apps, games and websites end to end.</li>
+        <li>Video, animation and design work.</li>
+        <li>Long research and analysis that runs while you sleep.</li>
+        <li>Projects too big to finish in one sitting.</li>
+      </ul>
+      <p class="warn"><b>Reality check:</b> It's brand new, and most of the numbers are OpenAI's own. OpenAI rates it Critical for cybersecurity capability, so it ships with strict safeguards that may block some requests.</p>
+
+      <h4>The official report</h4>
+      <div class="papers">
+        <div class="paper main">
+          <span class="plabel">Read this first</span>
+          <a class="ptitle" href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener">GPT-6.3 Astra System Card</a>
+          <span class="pmeta">OpenAI · Dec 2026</span>
+          <span class="pdesc">The full safety and capability report.</span>
+        </div>
+        <div class="paper">
+          <span class="plabel">Then read</span>
+          <a class="ptitle" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">Introducing GPT-6.3 Astra</a>
+          <span class="pmeta">OpenAI · Dec 2026</span>
+          <span class="pdesc">The launch post, with persistent mode and the benchmark table against Fable 5.2, Opus 5.5 and Neon.</span>
+        </div>
+      </div>
+
+      <h4>Watch &amp; try</h4>
+      <ul class="res">
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=rULRmRt6UT0" target="_blank" rel="noopener">GPT-6.3 Astra for Developers</a> <em>· OpenAI, 8 min. Start here.</em></span></li>
+        <li><span class="kind watch">Watch</span><span><a href="https://www.youtube.com/watch?v=uKhoC9S5zMs" target="_blank" rel="noopener">GPT-6.3 Astra FINALLY Solved Video Editing...</a> <em>· Riley Brown, 33 min.</em></span></li>
+        <li><span class="kind try">Try</span><span><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a></span></li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- PICK BY JOB -->
+<section class="block" id="pick">
+  <div class="wrap">
+    <span class="eyebrow">Part 04 · Pick by job</span>
+    <h2 class="display">Which model for which job</h2>
+    <p class="intro">Find what you actually do. The first model listed is my pick, and the second is the backup.</p>
+    <div class="pick">
+      <div><b>Build a complex app</b><p>Full apps, big refactors, code migrations.</p><div class="order"><a href="#m5">Opus 5.5</a><a href="#m13">GPT-6.3 Astra</a></div></div>
+      <div><b>Hardest coding &amp; science</b><p>Problems other models give up on.</p><div class="order"><a href="#m2">Fable 5.2</a><a href="#m8">Gemini 4 Carbon</a></div></div>
+      <div><b>Everyday work, best value</b><p>Writing, analysis, daily coding.</p><div class="order"><a href="#m12">GPT-6.2 Sol</a><a href="#m6">Sonnet 5.5</a></div></div>
+      <div><b>Research &amp; coding</b><p>Reports from PDFs, sheets, charts and video.</p><div class="order"><a href="#m10">Gemini 4 Neon</a><a href="#m2">Fable 5.2</a></div></div>
+      <div><b>Repetitive, high-volume jobs</b><p>Summaries, tagging, data entry, support.</p><div class="order"><a href="#m3">Haiku 5.5</a><a href="#m3">GPT-6 Luna</a></div></div>
+      <div><b>Let AI use your computer</b><p>Clicking, typing, filling forms.</p><div class="order"><a href="#m11">GPT-6.1 Terra</a><a href="#m3">Haiku 5.5</a></div></div>
+      <div><b>Long-running projects</b><p>Work that runs for hours, or overnight.</p><div class="order"><a href="#m13">GPT-6.3 Astra</a><a href="#m2">Fable 5.2</a></div></div>
+      <div><b>Totally free</b><p>No subscription at all.</p><div class="order"><a href="#m9">Gemini 4 Hydrogen</a><a href="#m3">GPT-6 Luna</a></div></div>
+      <div><b>What's happening right now</b><p>News, trends, what people are saying on X.</p><div class="order"><a href="#m4">Grok 4.7 (free)</a></div></div>
+      <div><b>Skip entirely</b><p>Better and cheaper options exist.</p><div class="order"><a href="#m1">Opus 4.6–4.8</a><a href="#m7">Gemini 4 Argon</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MONEY -->
+<section class="block" id="money">
+  <div class="wrap">
+    <span class="eyebrow">Part 05 · Worth your money?</span>
+    <h2 class="display">Don't pay for three plans</h2>
+    <p class="intro">You don't need every model. Most people need one paid plan and the free tools for everything else.</p>
+    <div class="flow">
+      <div><b>1 · One plan</b>Pay for one subscription, not three. They overlap far more than the demos suggest.</div>
+      <div><b>2 · Your main job</b>Choose that plan by the work you do most, using the list below.</div>
+      <div><b>3 · Free for the rest</b>Use the free stack for everything else.</div>
+      <div><b>4 · Use the API</b>If you build things, paying per token can cost less than a plan.</div>
+      <div><b>5 · Re-check</b>In 2026 the top model changed every few weeks. Check again every three months.</div>
+    </div>
+
+    <div class="pick" style="margin-top:26px">
+      <div><b>Mostly code or build apps</b><p>A Claude plan. It gives you Opus 5.5 and Sonnet 5.5 in Claude Code, and Fable 5.2 on Pro and above.</p><div class="order"><a href="#m5">Opus 5.5</a><a href="#m6">Sonnet 5.5</a><a href="#m2">Fable 5.2</a></div></div>
+      <div><b>Mostly everyday work &amp; automation</b><p>ChatGPT Plus or above. It gives you Sol, Terra and Astra, with 3× more Astra usage since 11 Dec.</p><div class="order"><a href="#m12">Sol</a><a href="#m11">Terra</a><a href="#m13">Astra</a></div></div>
+      <div><b>Mostly research &amp; Google apps</b><p>Google AI Pro. It gives you Neon in the Gemini app and Antigravity. You only need Ultra if you want Carbon.</p><div class="order"><a href="#m10">Neon</a><a href="#m8">Carbon (Ultra)</a></div></div>
+      <div><b>The free stack</b><p>Gemini 4 Hydrogen in the Gemini app and Search. GPT-6 Luna in the ChatGPT desktop app. Grok 4.7 in the Grok app.</p><div class="order"><a href="#m9">Hydrogen</a><a href="#m3">Luna</a><a href="#m4">Grok</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECK -->
+<section class="block" id="check">
+  <div class="wrap">
+    <span class="eyebrow">Part 06 · Check it yourself</span>
+    <h2 class="display">The official reports</h2>
+    <p class="intro">Every major model now ships with a <b>system card</b> or <b>model card</b>: the company's own report on what the model can do, how it was tested and what it blocks. These are the closest thing to a research paper for each model. Here's the one to read for each verdict.</p>
+    <ol class="plist">
+      <li><span class="pn">01</span><div><span class="ptopic">Claude Opus 4.6, 4.7 &amp; 4.8 · D tier</span><a href="https://www.anthropic.com/claude-opus-4-8-system-card" target="_blank" rel="noopener">Claude Opus 4.8 System Card</a><em>Anthropic · May 2026</em></div></li>
+      <li><span class="pn">02</span><div><span class="ptopic">Claude Fable 5 series · S tier</span><a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card" target="_blank" rel="noopener">Claude Fable 5.2 &amp; Mythos 5.2 System Card</a><em>Anthropic · Nov 2026</em></div></li>
+      <li><span class="pn">03</span><div><span class="ptopic">GPT-6 Luna &amp; Claude Haiku 5.5 · A tier</span><a href="https://www.anthropic.com/claude-haiku-5-5-system-card" target="_blank" rel="noopener">Claude Haiku 5.5 System Card</a><em>Anthropic · Oct 2026</em></div></li>
+      <li><span class="pn">04</span><div><span class="ptopic">Grok 4.7 · C tier</span><a href="https://x.ai/news/grok-4-7" target="_blank" rel="noopener">Introducing Grok 4.7</a><em>xAI · Sep 2026</em></div></li>
+      <li><span class="pn">05</span><div><span class="ptopic">Claude Opus 5.5 · S tier</span><a href="https://anthropic.com/claude-opus-5-5-system-card" target="_blank" rel="noopener">Claude Opus 5.5 System Card</a><em>Anthropic · Sep 2026</em></div></li>
+      <li><span class="pn">06</span><div><span class="ptopic">Claude Sonnet 5.5 · S tier</span><a href="https://www.anthropic.com/claude-sonnet-5-5-system-card" target="_blank" rel="noopener">Claude Sonnet 5.5 System Card</a><em>Anthropic · Sep 2026</em></div></li>
+      <li><span class="pn">07</span><div><span class="ptopic">Gemini 4 Argon · C tier</span><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Argon Model Card</a><em>Google DeepMind · Oct 2026</em></div></li>
+      <li><span class="pn">08</span><div><span class="ptopic">Gemini 4 Carbon · B tier</span><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Carbon Model Card</a><em>Google DeepMind · Nov 2026</em></div></li>
+      <li><span class="pn">09</span><div><span class="ptopic">Gemini 4 Hydrogen · A tier</span><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Hydrogen Model Card</a><em>Google DeepMind · Nov 2026</em></div></li>
+      <li><span class="pn">10</span><div><span class="ptopic">Gemini 4 Neon · S tier</span><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf" target="_blank" rel="noopener">Gemini 4 Neon Model Card</a><em>Google DeepMind · Nov 2026</em></div></li>
+      <li><span class="pn">11</span><div><span class="ptopic">GPT-6.1 Terra · A tier</span><a href="https://deploymentsafety.openai.com/gpt-6-1-terra" target="_blank" rel="noopener">GPT-6.1 Terra System Card (addendum)</a><em>OpenAI · Oct 2026, updated Dec 2026</em></div></li>
+      <li><span class="pn">12</span><div><span class="ptopic">GPT-6.2 Sol · S tier</span><a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" target="_blank" rel="noopener">GPT-6.2 System Card</a><em>OpenAI · Nov 2026</em></div></li>
+      <li><span class="pn">13</span><div><span class="ptopic">GPT-6.3 Astra · S tier</span><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener">GPT-6.3 Astra System Card</a><em>OpenAI · Dec 2026</em></div></li>
+    </ol>
+
+    <div class="why" style="margin-top:22px">
+      <span class="eyebrow">How to read a system card in 10 minutes</span>
+      <ol class="passes">
+        <li><b>The first page and the big table.</b> What's new, and how it scores against rival models.</li>
+        <li><b>Only the tests for your job.</b> Coding means Terminal-Bench or SWE tests. Office work means GDPval or Vals. Computer use means OSWorld.</li>
+        <li><b>The safety section.</b> What the model refuses or hands off to another model, so you're not surprised later.</li>
+      </ol>
+      <p>Remember: every company picks the tests it wins. For neutral rankings, check <a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">Artificial Analysis</a> and the <a href="https://www.vals.ai/" target="_blank" rel="noopener">Vals AI</a> index, then test the top two on your own work.</p>
+    </div>
+
+    <div class="teaser">
+      <span class="eyebrow">Coming next · AI Wrapped 2026</span>
+      <h3 class="display">Episode 2: AI agents &amp; automation tools</h3>
+      <p>Tomorrow I'm ranking the agents and automation tools of 2026 the same way: what's worth your money and what's only a demo. Follow so you don't miss it.</p>
+      <a class="btn" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">Follow @aiwithunnati</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-card">
+      <span class="eyebrow">AI Wrapped 2026</span>
+      <h3 class="display">Stop paying for demos</h3>
+      <p>I test the AI tools that launch every week and tell you which ones actually help your work, what's hype, and how to learn it for free. If that's useful to you, follow along.</p>
+      <a class="btn" href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">Follow @aiwithunnati</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="name">Unnati Tripathi</div>
+    <div class="title">AI Educator &amp; Content Creator · CEO &amp; Co-Founder, Maester Labs</div>
+    <a href="https://www.instagram.com/aiwithunnati/" target="_blank" rel="noopener">@aiwithunnati</a>
+    <p class="fine">Tiers are my personal opinion. Release dates, prices and benchmark numbers come from each company's official launch posts and system cards, checked on 20 December 2026. Benchmarks are mostly the companies' own claims. Prices and plans change often, so check the linked pages before you buy. Not sponsored by any AI company.</p>
+    <div class="copy">© 2026 Unnati Tripathi. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="totop" id="totop" href="#tiers">↑ Tier list</a>
+
+<script>
+(function(){
+  var b=document.getElementById('totop');
+  var m=document.getElementById('tiers');
+  window.addEventListener('scroll',function(){
+    b.classList.toggle('show',window.scrollY>m.offsetTop+600);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
